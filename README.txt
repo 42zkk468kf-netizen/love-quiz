@@ -1,0 +1,1 @@
+將整個資料夾上傳到 Vercel，Framework Preset 選 Other，Build Command 留空，Output Directory 留空。
